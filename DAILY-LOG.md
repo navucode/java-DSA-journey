@@ -49,3 +49,8 @@
 - implemented: Did class examples and solved the in class questions given 
 - Problems solved: 5
 - Key takeaway: Array definiton. Array memory. Array creation. Array input output and update. Array as function argument. Linear search. Binary search. Reversing an array. Pairs in Array.
+## NOVEMBER 28, 2026
+- Learned:
+- Implemented:
+- Problems solved:
+- Key takeaway:
