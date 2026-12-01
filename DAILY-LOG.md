@@ -58,3 +58,8 @@
 ** completing notes 
 ## NOVEMBER 30, 2026
 ** writing practical and preparation of CIE 2
+## DECEMBER 1, 2026 
+- Learned: Intuitive question: 1. Trapped water 2. Buy and sell stocks. Fully understood what the question is, what logic is used and how it is solved also learning how to use auxillary array. 
+- Implemented: class code example 
+- Problems solved: none 
+- Key takeaway: Program code for "trapped water" and "buy and sell stocks"
