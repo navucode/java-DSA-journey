@@ -50,7 +50,11 @@
 - Problems solved: 5
 - Key takeaway: Array definiton. Array memory. Array creation. Array input output and update. Array as function argument. Linear search. Binary search. Reversing an array. Pairs in Array.
 ## NOVEMBER 28, 2026
-- Learned:
-- Implemented:
-- Problems solved:
-- Key takeaway:
+- Learned: working with subarrays and what are they. How to print subarray. Max subarray sum logic and how to print it. Max subarray sum- method 1(BRUTE FORCE). Max subarray sum- method 2(PREFIX SUM). Max subarray sum- method 3(Kadane's Algorithm) also with its special case. 
+- Implemented: Class examples 
+- Problems solved: one(where i had to the special for kadane's algorithm for it to work full) 
+- Key takeaway: How to work with subarrays and three ways of calculating and printing max subarray sum.
+## NOVEMBER 29, 2026
+** completing notes 
+## NOVEMBER 30, 2026
+** writing practical and preparation of CIE 2
