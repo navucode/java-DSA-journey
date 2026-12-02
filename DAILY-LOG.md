@@ -63,3 +63,8 @@
 - Implemented: class code example 
 - Problems solved: none 
 - Key takeaway: Program code for "trapped water" and "buy and sell stocks"
+## DECEMBER 2, 2026
+- Learned: What is sorting and why is it used(for ascending and descending). Bubble sort- logic and code. Selection sort- logic and code. Insertion sort- logic and code. Inbuilt sort and how to use it. Counting sort- logic and code and its special condition. Introduction to 2D array. How to create 2D array and how it is saved in memory.
+- Implemented: class code example with class homework questions.
+- Problems solved: none
+- Key takeaway: The three types of sorting- Bubble, Selection and Insertion sort. Other sorting are such as counting and inbuilt sorting. 2D array is two dimensional array having two matrix form. How 2D array memory is saved differently in java.
