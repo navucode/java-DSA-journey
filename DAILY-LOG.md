@@ -68,3 +68,8 @@
 - Implemented: class code example with class homework questions.
 - Problems solved: none
 - Key takeaway: The three types of sorting- Bubble, Selection and Insertion sort. Other sorting are such as counting and inbuilt sorting. 2D array is two dimensional array having two matrix form. How 2D array memory is saved differently in java.
+## DECEMBER 3, 2026
+- Learned: spiral matrix question- logic and solution code. Diagonal sum question- logic and solution code(brute force and optimised)
+- Implemented: class code examples and related with existing leetcode problems. How to search in sorted matrix- logic and code.
+- Problems solved: 3(spiral matrix, diagonal sum, search in sorted matrix.
+- Key takeaway: spiral matrix requires us to print the output numbers in a spiral manner (by reading) from the given matrix array. Diagonal sum question on leetcode- two solutions one with 1ms runtime and another optimised with 0ms runtime with only one loop. How to search a key in a matrix array through binary search when the matrix is already sorted.
