@@ -75,3 +75,12 @@
 - Implemented: class code examples and related with existing leetcode problems. How to search in sorted matrix- logic and code.
 - Problems solved: 3(spiral matrix, diagonal sum, search in sorted matrix.
 - Key takeaway: spiral matrix requires us to print the output numbers in a spiral manner (by reading) from the given matrix array. Diagonal sum question on leetcode- two solutions one with 1ms runtime and another optimised with 0ms runtime with only one loop. How to search a key in a matrix array through binary search when the matrix is already sorted.
+## DECEMBER 5, 2026
+** CIE 2
+## DECEMBER 6, 2026
+** CIE 2
+## DECEMBER 7, 
+** CIE 2
+## DECEMBER 8, 2026
+** CIE 2
+
